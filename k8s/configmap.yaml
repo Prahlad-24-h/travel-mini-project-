@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: travel-config
+data:
+  DEST_SERVICE: "http://destination-service:3001/destinations"
+  BOOK_SERVICE: "http://booking-service:3002/book"
